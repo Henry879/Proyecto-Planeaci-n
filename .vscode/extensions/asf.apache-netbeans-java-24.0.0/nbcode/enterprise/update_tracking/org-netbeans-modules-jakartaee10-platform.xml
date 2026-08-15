@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><module codename="org.netbeans.modules.jakartaee10.platform/1">
+    <module_version install_time="1733324352151" last="true" origin="installer" specification_version="1.25">
+        <file crc="2561257797" name="config/Modules/org-netbeans-modules-jakartaee10-platform.xml"/>
+        <file crc="452046462" name="docs/jakartaee10-doc-api.jar"/>
+        <file crc="3888790686" name="modules/org-netbeans-modules-jakartaee10-platform.jar"/>
+    </module_version>
+</module>

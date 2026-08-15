@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><module codename="org.netbeans.modules.maven.hints/1">
+    <module_version install_time="1727893215099" last="true" origin="installer" specification_version="1.66">
+        <file crc="2933392708" name="config/Modules/org-netbeans-modules-maven-hints.xml"/>
+        <file crc="2019035943" name="modules/org-netbeans-modules-maven-hints.jar"/>
+    </module_version>
+</module>

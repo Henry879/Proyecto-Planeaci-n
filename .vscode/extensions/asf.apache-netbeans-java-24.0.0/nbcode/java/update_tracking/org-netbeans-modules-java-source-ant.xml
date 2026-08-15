@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><module codename="org.netbeans.modules.java.source.ant">
+    <module_version install_time="1733324881771" last="true" origin="installer" specification_version="1.57.0.1.6">
+        <file crc="1612355534" name="ant/nblib/org-netbeans-modules-java-source-ant.jar"/>
+        <file crc="108073265" name="config/Modules/org-netbeans-modules-java-source-ant.xml"/>
+        <file crc="2155120145" name="modules/org-netbeans-modules-java-source-ant.jar"/>
+    </module_version>
+</module>

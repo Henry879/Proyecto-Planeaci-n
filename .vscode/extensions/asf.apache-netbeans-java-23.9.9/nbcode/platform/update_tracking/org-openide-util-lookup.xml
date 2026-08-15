@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><module codename="org.openide.util.lookup">
+    <module_version install_time="1727892566232" last="true" origin="installer" specification_version="8.60">
+        <file crc="1579721529" name="lib/org-openide-util-lookup.jar"/>
+    </module_version>
+</module>

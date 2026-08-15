@@ -1,0 +1,36 @@
+00:00:00.820226 VirtualBox GUI VM Selector Window 7.0.20 r163906 win.amd64 (Jul 10 2024 14:54:08) release log
+00:00:00.820228 Log opened 2024-09-10T00:59:38.720072500Z
+00:00:00.820228 Build Type: release
+00:00:00.820230 OS Product: Windows 11
+00:00:00.820231 OS Release: 10.0.22631
+00:00:00.820231 OS Service Pack: 
+00:00:00.838617 DMI Product Name: Victus by HP Laptop 16-d0xxx
+00:00:00.843340 DMI Product Version:  
+00:00:00.843361 Firmware type: UEFI
+00:00:00.843752 Secure Boot: Enabled
+00:00:00.843761 Host RAM: 7830MB (7.6GB) total, 646MB available
+00:00:00.843764 Executable: C:\Program Files\Oracle\VirtualBox\VirtualBox.exe
+00:00:00.843765 Process ID: 5860
+00:00:00.843765 Package type: WINDOWS_64BITS_GENERIC
+00:00:00.843950 Qt version: 5.15.2
+00:00:00.845103 GUI: UIMediumEnumerator: Initial medium-enumeration finished!
+00:00:00.864399 GUI: UIMediumEnumerator: Medium-enumeration started...
+00:00:00.864442 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:13:55.224847 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:13:55.258087 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:14:57.256049 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:20:00.423265 GUI: UIMediumEnumerator: Medium with key={{c49bbf1a-2a7f-4d41-b550-43dfe25258d9}} created
+00:20:00.453908 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:20:41.678469 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:21:52.943951 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:22:00.231675 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:22:01.458520 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:23:13.774324 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:23:17.293111 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:28:37.855019 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:28:38.084479 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:28:46.465578 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:28:47.304803 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:58:06.709623 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:58:15.940129 GUI: UICommon: Handling aboutToQuit request..
+00:58:16.892214 GUI: UICommon: aboutToQuit request handled!

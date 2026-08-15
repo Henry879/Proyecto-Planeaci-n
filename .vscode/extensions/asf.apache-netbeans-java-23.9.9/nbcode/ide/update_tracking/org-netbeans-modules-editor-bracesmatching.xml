@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><module codename="org.netbeans.modules.editor.bracesmatching/0">
+    <module_version install_time="1727892766358" last="true" origin="installer" specification_version="1.65.0.55">
+        <file crc="3381231321" name="config/Modules/org-netbeans-modules-editor-bracesmatching.xml"/>
+        <file crc="48923073" name="modules/org-netbeans-modules-editor-bracesmatching.jar"/>
+    </module_version>
+</module>

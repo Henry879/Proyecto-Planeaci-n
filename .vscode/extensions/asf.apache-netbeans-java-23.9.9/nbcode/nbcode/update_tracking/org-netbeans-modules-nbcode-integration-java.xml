@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><module codename="org.netbeans.modules.nbcode.integration.java">
+    <module_version install_time="1727893797830" last="true" origin="installer" specification_version="1.0">
+        <file crc="86250900" name="config/Modules/org-netbeans-modules-nbcode-integration-java.xml"/>
+        <file crc="926757489" name="modules/org-netbeans-modules-nbcode-integration-java.jar"/>
+    </module_version>
+</module>

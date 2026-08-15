@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><module codename="org.netbeans.modules.groovy.debug/1">
+    <module_version install_time="1727893648151" last="true" origin="installer" specification_version="1.9">
+        <file crc="2762123381" name="config/Modules/org-netbeans-modules-groovy-debug.xml"/>
+        <file crc="963967093" name="modules/org-netbeans-modules-groovy-debug.jar"/>
+    </module_version>
+</module>

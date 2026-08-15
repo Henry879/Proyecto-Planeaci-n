@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><module codename="org.netbeans.modules.db/1">
+    <module_version install_time="1733324909324" last="true" origin="installer" specification_version="1.95.0.30">
+        <file crc="991214267" name="config/ModuleAutoDeps/org-netbeans-modules-db.xml"/>
+        <file crc="1197382036" name="config/Modules/org-netbeans-modules-db.xml"/>
+        <file crc="3955856898" name="modules/ext/ddl.jar"/>
+        <file crc="3191615039" name="modules/org-netbeans-modules-db.jar"/>
+    </module_version>
+</module>
